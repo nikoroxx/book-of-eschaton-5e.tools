@@ -1,0 +1,739 @@
+{
+	"_meta": {
+		"sources": [
+			{
+				"json": "BOE",
+				"abbreviation": "BoE",
+				"full": "Book of Eschaton",
+				"version": "'14",
+				"authors": [
+					"Roxxi"
+				],
+				"color": "a52289",
+				"colorNight": "b91886",
+				"edition": "classic"
+			}
+		],
+		"dateAdded": 1796226264,
+		"dateLastModified": 1796226264,
+		"edition": "classic"
+	},
+	
+	"variantrule": [
+		{
+			"name": "Toll Points",
+			"source": "BOE",
+			"page": 0,
+			"ruleType": "C",
+			"entries": [
+				"Toll Points, referred to as just Toll, are a measure of how strong a sentient creature is mentally. Distress increases toll and eustress lowers toll. Toll will always start at 0 and can go beyond its maximum capacity, in which a {@variantrule resolve test|BOE|test of one's resolve} will occur."
+			]
+		},
+		{
+			"name": "Resolve Test",
+			"source": "BOE",
+			"page": 0,
+			"ruleType": "C",
+			"entries": [
+				"When under high stress, one's resolve is tested. When a player character's {@variantrule Toll Points|BOE} go beyond their maximum value, that player must perform a {@dice 1d10} roll, entering {@condition panic|BOE} when they roll an 8 or below."
+			]
+		},
+		{
+			"name": "Reputation",
+			"source": "BOE",
+			"page": 0,
+			"ruleType": "C",
+			"entries": [
+				"placeholder; will be added in 0.2.0"
+			]
+		}
+	],
+	
+	"monster": [
+		{
+			"name": "The Paolian Wanderer",
+			"shortName": true,
+			"alias": [
+				"tpw"
+			],
+			"source": "BOE",
+			"page": 67,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					{
+						"tag": "dragonborn",
+						"prefix": "white"
+					}
+				]
+			},
+			"alignment": [
+				"N",
+				"E"
+			],
+			"ac": [
+				{
+					"special": "18 (krahma armor)"
+				}
+			],
+			"hp": {
+				"average": 416,
+				"formula": "49d8 + 196"
+			},
+			"speed": {
+				"walk": 40
+			},
+			"str": 22,
+			"dex": 23,
+			"con": 18,
+			"int": 12,
+			"wis": 20,
+			"cha": 19,
+			"save": {
+				"dex": "+14",
+				"con": "+12",
+				"wis": "+13"
+			},
+			"skill": {
+				"deception": "+12",
+				"insight": "+13",
+				"perception": "+13",
+				"stealth": "+14"
+			},
+			"senses": [
+				"darkvision 120 ft."
+			],
+			"passive": 23,
+			"resist": [
+				"cold",
+				"necrotic",
+				{
+					"resist": [
+						"bludgeoning",
+						"piercing",
+						"slashing"
+					],
+					"note": "from nonmagical attacks",
+					"cond": true
+				}
+			],
+			"immune": [
+				"poison"
+			],
+			"conditionImmune": [
+				"blinded",
+				"charmed",
+				"deafened",
+				"exhaustion",
+				"frightened",
+				"poisoned",
+				"stunned",
+				"unconscious"
+			],
+			"languages": [
+				"Paolian Draconic"
+			],
+			"cr": "25",
+			"trait": [
+				{
+					"name": "Legendary Resistance (3/Day)",
+					"entries": [
+						"If the champion fails a saving throw, it can choose to succeed instead."
+					]
+				}
+			],
+			"actionHeader": [],
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"The champion makes two Severing Bladesaw attacks and uses To The Great Nothing."
+					]
+				},
+				{
+					"name": "Severing Bladesaw",
+					"entries": [
+						"{@atk mw} {@hit 14} to hit, reach 5 ft., one target. {@h}13 ({@damage 2d6 + 6}) slashing damage plus 33 ({@damage 6d10}) cold damage, and the champion regains 10 hit points."
+					]
+				},
+				{
+					"name": "To The Great Nothing",
+					"entries": [
+						"The champion summons a hungering rift around a creature it can see within 120 feet of itself. The creature must make a {@dc 22} Constitution saving throw. On a failed save, the creature takes 49 ({@damage 11d8}) force damage and has the {@condition stunned} condition until the start of the champion's next turn. On a successful save, the creature only takes half as much damage. If a creature is reduced to 0 hit points by this effect, the creature dies and is reduced to a skull."
+					]
+				}
+			],
+			"bonus": [
+				{
+					"name": "Drifting Among Snowfall {@recharge 4}",
+					"entries": [
+						"The champion, along with any equipment it is wearing or carrying, has the {@condition invisible} condition and teleports to an unoccupied space it can see within 30 feet of itself. The champion remains {@condition invisible} until the start of its next turn or immediately after it deals damage."
+					]
+				}
+			],
+			"legendaryHeader": [
+				"Legendary Action Uses: 3. Immediately after another creature's turn, The Paolian Wanderer can expend a use to take one of the following actions. The Paolian Wanderer regains all expended uses at the start of each of its turns."
+			],
+			"legendary": [
+				{
+					"name": "Lamgos",
+					"entries": [
+						"The champion unleashes a burst of crushing force on a creature it can see within 30 feet of itself. The creature must succeed on a {@dc 22} Strength saving throw or take 14 ({@damage 4d6}) force damage and have the {@condition prone} condition."
+					]
+				},
+				{
+					"name": "Zofayha",
+					"entries": [
+						"The champion moves up to its speed or commands its mount to move up to its speed. This movement doesn't provoke opportunity attacks."
+					]
+				},
+				{
+					"name": "Nilrot (Costs 2 Actions)",
+					"entries": [
+						"The champion emits a magic wave in a 60-foot cone. Every spell of 5th level or lower ends on creatures and objects of the champion's choice in that area."
+					]
+				}
+			],
+			"environment": [
+				"mountain"
+			],
+			"tokenHref": {
+				"type": "external",
+				"url": ""
+			},
+			"traitTags": [
+				"Legendary Resistances"
+			],
+			"senseTags": [
+				"SD"
+			],
+			"actionTags": [
+				"Multiattack"
+			],
+			"languageTags": [
+				"DR"
+			],
+			"damageTags": [
+				"C",
+				"O",
+				"S"
+			],
+			"miscTags": [
+				"AOE",
+				"MW"
+			],
+			"conditionInflict": [
+				"invisible",
+				"prone",
+				"stunned"
+			],
+			"savingThrowForced": [
+				"constitution",
+				"strength"
+			],
+			"hasFluff": true,
+			"hasFluffImages": true,
+			"fluff": {
+				"entries": [
+					{
+						"type": "section",
+						"entries": [
+							{
+								"type": "entries",
+								"entries": [
+									"'The Paolian Wanderer' is a name shrouded in folklore, detailing the bastard child of an aristocrat and a native from the age of the empire that was cast into the mountains as an infant, saved by Eìtalìî and made his thrall. When the time came for the revolution, they emerged from the cold and massacred all which were an obstacle in their vengeful odyssey. Eventually, they found their mother and drug her out into the cold, letting her freeze to death before taking her skull and walking back into the mountains."
+								]
+							},
+							{
+								"type": "entries",
+								"entries": [
+									"Of course, such tales are most likely fake and something to frighten children for the fun of it, as with all other creatures in the Daedic folklore. Though this is not a beast of folklore. Far, far from it."
+								]
+							}
+						]
+					}
+				],
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "external",
+							"url": "https://cdn.phototourl.com/anon/2026-12-01-5b13cf2b-c71c-494f-a8c3-c351e306cf55.png"
+						},
+						"title": "Hachiware",
+						"credit": "(this is a placeholder)"
+					}
+				]
+			}
+		}
+	],
+	
+	"spell": [
+		{
+			"name": "Beseech For The Wandering Soul",
+			"source": "BOE",
+			"level": 9,
+			"school": "C",
+			"time": [
+				{
+					"number": 1,
+					"unit": "action"
+				}
+			],
+			"range": {
+				"type": "point",
+				"distance": {
+					"type": "self"
+				}
+			},
+			"components": {
+				"v": true,
+				"m": {
+					"text": "the mark of the Paolian Wanderer",
+					"consume": true
+				}
+			},
+			"duration": [
+				{
+					"type": "instant"
+				}
+			],
+			"entries": [
+				"Summon {@creature the Paolian Wanderer|BOE}."
+			],
+			"classes": {
+				"fromClassList": []
+			}
+		},
+		{
+			"name": "Eldritch Whip",
+			"source": "BOE",
+			"page": 67,
+			"level": 5,
+			"school": "T",
+			"subschools": [
+				"corpomancy"
+			],
+			"time": [
+				{
+					"number": 1,
+					"unit": "action"
+				},
+				{
+					"number": 1,
+					"unit": "reaction",
+					"condition": "which you take when a {@condition frightened|PHB} creature within range attempts to attack you or an ally."
+				}
+			],
+			"range": {
+				"type": "point",
+				"distance": {
+					"type": "feet",
+					"amount": 15
+				}
+			},
+			"components": {
+				"v": true,
+				"m": "a khrama shard"
+			},
+			"duration": [
+				{
+					"type": "instant"
+				}
+			],
+			"entries": [
+				"You stab a khrama shard into your deltoid and transform your arm into a fleshy bullwhip. When attempting to flagellate a target, they must perform a Dexterity saving throw, taking {@damage 8d8} Force damage and becoming {@condition frightened|PHB} until the start of your next turn on failure. On a success, the target only takes half damage.",
+				"If the target is already {@condition frightened|PHB}, instead of inflicting the condition, deal an additional {@damage 2d8} Force damage on failure instead."
+			],
+			"entriesHigherLevel": [
+				{
+					"type": "entries",
+					"name": "Using a Higher-Level Spell Slot",
+					"entries": [
+						"The target takes an additional {@damage 1d8} Force damage on failure for each spell slot level above 5."
+					]
+				}
+			],
+			"classes": {
+				"fromClassList": [
+					{
+						"name": "Warlock",
+						"source": "PHB"
+					},
+					{
+						"name": "Wizard",
+						"source": "PHB"
+					}
+				]
+			},
+			"conditionInflict": [
+				"frightened"
+			]
+		},
+		{
+			"name": "Greater Transfiguration",
+			"source": "BOE",
+			"page": "?",
+			"level": 3,
+			"school": "T",
+			"subschools": [
+				"transfiguration"
+			],
+			"time": [
+				{
+					"number": 5,
+					"unit": "minute"
+				}
+			],
+			"range": {
+				"type": "point",
+				"distance": {
+					"type": "touch"
+				}
+			},
+			"components": {
+				"v": true,
+				"s": true,
+				"m": "a 24oz pouch of tobacco"
+			},
+			"duration": [
+				{
+					"type": "timed",
+					"duration": {
+						"type": "hour",
+						"amount": 1
+					}
+				}
+			],
+			"entries": [
+				"You manipulate the soul of a creature to change their form at will, albeit in a risky fashion. When performing greater transfiguration, roll a DC 8 Wisdom saving throw. On a failure, the target will take {@damage 2d8} force damage.",
+				"On a success, the caster must roll a {@dice d6} to determine which transfiguration is placed on the target.",
+				{
+					"type": "table",
+					"caption": "Transfigurations",
+					"colLabels": [
+						"{@dice d6}",
+						"Transfiguration",
+						"Effects"
+					],
+					"colStyles": [
+						"col-2 set center",
+						"col-4",
+						"col-6"
+					],
+					"rows": [
+						[
+							"1",
+							"Elven Sight",
+							"You gain {@sense darkvision|PHB} with a range of 60ft."
+						],
+						[
+							"2",
+							"Owlin Flight",
+							"You gain flight speed equal to your walking speed."
+						],
+						[
+							"3",
+							"Draconic Resilience",
+							"You acquire resistance and advantage on saving throws against one of the following damage types: Fire, Lightning, Cold, Acid, Poison"
+						],
+						[
+							"4",
+							"Orcish Strength",
+							"When attempting to carry, lift, drag or push an object or series of objects, you count as one size larger."
+						],
+						[
+							"5",
+							"Phantasmic Stealth",
+							"You are rendered {@condition invisible|PHB} when standing in darkness or dim light."
+						],
+						[
+							"6",
+							"Halfling Luck",
+							"When you fail a saving throw or skill check, you can choose to reroll the die for a more favorable outcome, though you have to use the newly rolled value. You can only perform this twice."
+						]
+					]
+				},
+				"Whenever a transfiguration is performed on a target that has already been transfigurated, if successful, the new transfiguration will overwrite the old one."
+			],
+			"classes": {
+				"fromClassList": [
+					{
+						"name": "Warlock",
+						"source": "PHB"
+					},
+					{
+						"name": "Artificer",
+						"source": "ERLW"
+					}
+				],
+				"fromSubclass": [
+					{
+						"class": {
+							"name": "Gunslinger",
+							"source": "VSS"
+						},
+						"subclass": {
+							"name": "Spellslinger",
+							"shortName": "Spellslinger",
+							"source": "VSS"
+						}
+					}
+				]
+			}
+		},
+		{
+			"name": "Transfiguration",
+			"source": "BOE",
+			"level": 1,
+			"school": "T",
+			"subschools": [
+				"transfiguration"
+			],
+			"time": [
+				{
+					"number": 5,
+					"unit": "minute"
+				}
+			],
+			"range": {
+				"type": "point",
+				"distance": {
+					"type": "touch"
+				}
+			},
+			"components": {
+				"v": true,
+				"s": true,
+				"m": "an 8oz pouch of tobacco"
+			},
+			"duration": [
+				{
+					"type": "timed",
+					"duration": {
+						"type": "hour",
+						"amount": 1
+					}
+				}
+			],
+			"entries": [
+				"You manipulate the soul of a creature to change their form at will, albeit in a risky fashion. When performing transfiguration, roll a DC 8 Wisdom saving throw. On a failure, the target will take {@dice 1d8} force damage.",
+				"On a success, the caster must roll a {@dice d4} to determine which transfiguration is placed on the target.",
+				{
+					"type": "table",
+					"caption": "Transfigurations",
+					"colLabels": [
+						"{@dice d4}",
+						"Transfiguration",
+						"Effects"
+					],
+					"colStyles": [
+						"col-2 set center",
+						"col-4",
+						"col-6"
+					],
+					"rows": [
+						[
+							"1",
+							"Owl Sight",
+							"All ranged weapon attacks you perform have an extra {@dice 1d4} added to their attack roll."
+						],
+						[
+							"2",
+							"Insect Reflexes",
+							"You gain a +2 modifier to your saving throws."
+						],
+						[
+							"3",
+							"Heavy Limbs",
+							"All melee weapon attacks you perform have an extra {@dice 1d4} added to their attack roll."
+						],
+						[
+							"4",
+							"Thick Skin",
+							"You gain +1 AC."
+						]
+					]
+				},
+				"Whenever a transfiguration is performed on a target that has already been transfigurated, if successful, the new transmutation will overwrite the old one."
+			],
+			"classes": {
+				"fromClassList": [
+					{
+						"name": "Warlock",
+						"source": "PHB"
+					},
+					{
+						"name": "Artificer",
+						"source": "ERLW"
+					},
+					{
+						"name": "Warlock",
+						"source": "XPHB"
+					}
+				],
+				"fromSubclass": [
+					{
+						"class": {
+							"name": "Gunslinger",
+							"source": "VSS"
+						},
+						"subclass": {
+							"name": "Spellslinger",
+							"shortName": "Spellslinger",
+							"source": "VSS"
+						}
+					}
+				]
+			}
+		}
+	],
+
+	"feat": [
+		{
+			"name": "Half Light",
+			"source": "BOE",
+			"page": 0,
+			"prerequisite": [
+				{
+					"level": 4,
+					"otherSummary": {
+						"entry": "proficiency in Athletics"
+					}
+				}
+			],
+			"entries": [
+				"Sensing when a situation may turn dangerous is your specialty, and you tend to be prepared whenever that may be the case. In addition to being inable to be {@condition surprised|PHB}, you gain advantage on all actions and bonus actions you perform during your first turn. As a downside, you suffer from paranoia, gaining {@dice 1d4} Toll at the start of each of your turn in combat."
+			]
+		},
+		{
+			"name": "Fear And Loathing",
+			"source": "BOE",
+			"page": 0,
+			"prerequisite": [
+				{
+					"level": 8,
+					"otherSummary": {
+						"entry": "experience {@condition Panic|BOE} five or more times"
+					}
+				}
+			],
+			"entries": [
+				"You have toyed with mankind's core motives far too long, and now suffer for it. Upon acquisition of this feat, your character's Toll cannot be lowered if your character goes under Panic."
+			]
+		}
+	],
+	
+	"condition": [
+		{
+			"name": "Panic",
+			"source": "BOE",
+			"page": 0,
+			"entries": [
+				"If one fails to keep their cool under immense pressure, they enter a blind panic. While under panic, all attack rolls, ability checks and saving throws have disadvantage. This ends when either the specified duration ends or when a character's Toll goes below their maximum value; the latter does not apply when a character goes under Panic while having Toll below their maximum value."
+			]
+		},
+		{
+			"name": "Inebriated",
+			"source": "BOE",
+			"page": 0,
+			"entries": [
+				"Some spirits are heavier in alcoholic content than others, which can lead to sickness. When you acquire this condition, you most perform a DC 8 Constitution saving throw, throwing up, losing all buffs gained from potions which give this condition, and gaining 1d8 Toll on a failure. For every consecutive gain of this condition, perform the saving throw once more, except with the DC being increased by 2 and the Toll gained being increased by 2d8."
+			]
+		}
+	],
+	
+	"item": [
+		{
+			"name": "Whaler's Fix",
+			"source": "BOE",
+			"page": 0,
+			"type": "P",
+			"rarity": "common",
+			"value": 2500,
+			"entries": [
+				"Give yourself the mind of a whaler with Whaler's Fix! Upon consumption, lose 20 {@variantrule Toll Points|BOE}."
+			]
+		},
+		{
+			"name": "Like Clockwork",
+			"source": "BOE",
+			"page": 0,
+			"type": "P",
+			"rarity": "uncommon",
+			"value": 10000,
+			"entries": [
+				"Keep your internals well-oiled... just Like Clockwork! Upon consumption, become {@condition inebriated|BOE} for 8 hours and gain +15ft of walking speed until you are no longer {@condition inebriated|BOE}."
+			]
+		},
+		{
+			"name": "Death 21",
+			"source": "BOE",
+			"page": 0,
+			"type": "P",
+			"rarity": "uncommon",
+			"value": 10000,
+			"entries": [
+				"Deny death as soon as you can drink, with Death 21! Upon consumption, become {@condition inebriated|BOE} for eight hours and become inable to starve or sleep until you are no longer {@condition inebriated|BOE}."
+			]
+		},
+		{
+			"name": "Red Sap",
+			"source": "BOE",
+			"page": 0,
+			"type": "P",
+			"rarity": "uncommon",
+			"value": 22500,
+			"entries": [
+				"Can't beat the fiery sweet heat of the great Red Sap! Upon consumption, become {@condition inebriated|BOE} for 8 hours and enter {@classFeature rage|Barbarian|PHB|1} for 10 minutes."
+			]
+		},
+		{
+			"name": "High Shelf",
+			"source": "BOE",
+			"page": 0,
+			"type": "P",
+			"rarity": "uncommon",
+			"value": 30000,
+			"entries": [
+				"Live life with aristocratic flair, always pick stuff off the High Shelf! Upon consumption, become {@condition inebriated|BOE} for 8 hours and gain advantage on a single roll of your choice while {@condition inebriated|BOE}."
+			]
+		}
+	],
+	"deity": [
+		{
+			"name": "Ròilos",
+			"source": "BOE",
+			"page": 0,
+			"title": "Lord Time",
+			"domains": [
+				"Fate",
+				"Time"
+			],
+			"pantheon": "Fifteen Children",
+			"symbol": "a circle with a line extending up from its radius, with another line extending to the right but stopping at the circle barrier",
+			"alignment": [
+				"L",
+				"N"
+			]
+		},
+		{
+			"name": "Eìtalíî",
+			"source": "BOE",
+			"title": "King Nothing",
+			"domains": [
+				"Death",
+				"War"
+			],
+			"pantheon": "Fifteen Children",
+			"symbol": "three circles stacked vertically, two touching one another by the lines and one touching both circle's radius, with a line going through them all, the middle circle having an additional two lines going outward perpendicularly in an upward diagonal fashion",
+			"alignment": [
+				"L",
+				"E"
+			]
+		}
+	]
+}
