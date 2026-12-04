@@ -4,8 +4,8 @@ This repository is used for storing custom .json files in 5e.tools for the campa
 
 How to add and update homebrew:
 - Click on the current version (book-of-eschaton-main.json)
-- Copy the raw.githubusercontent.com link
-- Go to 'Homebrew Manager' on 5e.tools (Utilities > Homebrew Manager)
+- Click the 'Raw' button on the main file, then copy the link in the search bar above once it finishes loading.
+- Go to the Homebrew Manager on 5e.tools (Utilities > Homebrew Manager)
 - Click 'Load from URL'
 - Paste the copied link
 - Click 'OK'
