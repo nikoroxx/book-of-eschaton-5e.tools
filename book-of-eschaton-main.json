@@ -2,10 +2,10 @@
 	"_meta": {
 		"sources": [
 			{
-				"json": "BOE",
-				"abbreviation": "BoE",
-				"full": "Book of Eschaton",
-				"version": "'14",
+				"json": "boe",
+				"abbreviation": "BoE'4R",
+				"full": "Book of Eschaton (Before Release)",
+				"version": "'0.1.5",
 				"authors": [
 					"Roxxi"
 				],
@@ -21,29 +21,44 @@
 	"variantrule": [
 		{
 			"name": "Toll Points",
-			"source": "BOE",
+			"source": "boe",
 			"page": 0,
 			"ruleType": "C",
 			"entries": [
-				"Toll Points—or simply Toll—are a measure of how strong a sentient creature is mentally. Distress increases toll and eustress lowers toll. Toll will always start at 0 and can go beyond its maximum capacity, in which a {@variantrule resolve test|BOE|test of one's resolve} will occur."
+				"Toll Points—or simply Toll—are a measure of how strong a sentient creature is mentally. Distress increases toll and eustress lowers toll. Toll will always start at 0 and can go beyond its maximum capacity, in which a {@variantrule resolve test|boe|test of one's resolve} will occur."
 			]
 		},
 		{
 			"name": "Resolve Test",
-			"source": "BOE",
+			"source": "boe",
 			"page": 0,
 			"ruleType": "C",
 			"entries": [
-				"When under high stress, one's resolve is tested. When a player character's {@variantrule Toll Points|BOE} go beyond their maximum value, that player must perform a {@dice 1d10} roll, their character becoming {@condition panicked|BOE} when they roll an 8 or below. If that player rolls a 9 or 10, their character is instead {@condition composed|BOE}"
+				"When under high stress, one's resolve is tested. When a player character's {@variantrule Toll Points|boe} go beyond their maximum value, that player must perform a {@dice 1d10} roll, their character becoming {@condition panicked|boe} when they roll an 8 or below. If that player rolls a 9 or 10, their character is instead {@condition composed|boe}"
 			]
 		},
 		{
 			"name": "Reputation",
-			"source": "BOE",
+			"source": "boe",
 			"page": 0,
 			"ruleType": "C",
 			"entries": [
 				"placeholder; will be added in 0.2.0"
+			]
+		}
+	],
+	"language": [
+		{
+			"name": "Daedic",
+			"source": "boe",
+			"page": 0,
+			"dialects": [
+				"Dadoratì",
+				"Paoratì",
+				"Vìatòratì"
+			],
+			"entries": [
+				"THe native language of the Daedic people."
 			]
 		}
 	],
@@ -54,7 +69,7 @@
 			"alias": [
 				"tpw"
 			],
-			"source": "BOE",
+			"source": "boe",
 			"page": 67,
 			"size": [
 				"M"
@@ -271,7 +286,7 @@
 	"spell": [
 		{
 			"name": "Eldritch Whip",
-			"source": "BOE",
+			"source": "boe",
 			"page": 67,
 			"level": 5,
 			"school": "T",
@@ -336,7 +351,7 @@
 		},
 		{
 			"name": "Greater Transfiguration",
-			"source": "BOE",
+			"source": "boe",
 			"page": "?",
 			"level": 3,
 			"school": "T",
@@ -448,7 +463,7 @@
 		},
 		{
 			"name": "Transfiguration",
-			"source": "BOE",
+			"source": "boe",
 			"level": 1,
 			"school": "T",
 			"subschools": [
@@ -555,7 +570,7 @@
 	"feat": [
 		{
 			"name": "Half Light",
-			"source": "BOE",
+			"source": "boe",
 			"page": 0,
 			"prerequisite": [
 				{
@@ -571,13 +586,13 @@
 		},
 		{
 			"name": "Fear And Loathing",
-			"source": "BOE",
+			"source": "boe",
 			"page": 0,
 			"prerequisite": [
 				{
 					"level": 8,
 					"otherSummary": {
-						"entry": "deliberately become {@condition panicked|BOE} from a failed {@variantrule Resolve Test|BOE|test of one's resolve} five or more times"
+						"entry": "deliberately become {@condition panicked|boe} from a failed {@variantrule Resolve Test|boe|test of one's resolve} five or more times"
 					}
 				}
 			],
@@ -587,12 +602,12 @@
 		},
 		{
 			"name": "Atìradi's Blessing",
-			"source": "BOE",
+			"source": "boe",
 			"page": 0,
 			"prerequisite": [
 				{
 					"otherSummary": {
-						"entry": "experience a {@variantrule resolve test|BOE|test of one's resolve} while {@variantrule death saving throw|XPHB|at death's door}"
+						"entry": "experience a {@variantrule resolve test|boe|test of one's resolve} while {@variantrule death saving throw|XPHB|at death's door}"
 					}
 				}
 			],
@@ -602,7 +617,7 @@
 					"type": "entries",
 					"name": "Unwavering Tenacity",
 					"entries": [
-						"When you gain a quarter total of your maximum {@variantrule toll points|BOE}, you gain a +1 to attack rolls and saving throws; if you lose a quarter total of your maximum toll, you lose that modifier. This modifier stacks with other modifiers."
+						"When you gain a quarter total of your maximum {@variantrule toll points|boe}, you gain a +1 to attack rolls and saving throws; if you lose a quarter total of your maximum toll, you lose that modifier. This modifier stacks with other modifiers."
 					]
 				},
 				{
@@ -618,15 +633,15 @@
 	"condition": [
 		{
 			"name": "Panicked",
-			"source": "BOE",
+			"source": "boe",
 			"page": 0,
 			"entries": [
-				"If one fails to keep their cool under immense pressure, they enter a blind panic. When a creature gains this condition, all attack rolls and saving throws have disadvantage. This ends when either the specified duration ends, when a character's {@variantrule toll points|BOE} go below their maximum value, or when a character is cleansed of a condition."
+				"If one fails to keep their cool under immense pressure, they enter a blind panic. When a creature gains this condition, all attack rolls and saving throws have disadvantage. This ends when either the specified duration ends, when a character's {@variantrule toll points|boe} go below their maximum value, or when a character is cleansed of a condition."
 			]
 		},
 		{
 			"name": "Inebriated",
-			"source": "BOE",
+			"source": "boe",
 			"page": 0,
 			"entries": [
 				"Some spirits are heavier in alcoholic content than others, which can lead to sickness. When you acquire this condition, you most perform a DC 8 Constitution saving throw, throwing up, losing all buffs gained from potions which give this condition, and gaining 1d8 Toll on a failure. For every consecutive gain of this condition, perform the saving throw once more, except with the DC being increased by 2 and the Toll gained being increased by 2d8."
@@ -634,102 +649,317 @@
 		},
 		{
 			"name": "Composed",
-			"source": "BOE",
+			"source": "boe",
 			"page": 0,
 			"entries": [
-				"Keeping one's composure under stress is vital to survival in the midst of a fight. When a creature gains this condition, they lose 70% of their maximum {@variantrule toll points|BOE} and gain advantage on attack rolls and saving throws. This ends when the specified duration ends."
+				"Keeping one's composure under stress is vital to survival in the midst of a fight. When a creature gains this condition, they lose 70% of their maximum {@variantrule toll points|boe} and gain advantage on attack rolls and saving throws. This ends when the specified duration ends."
 			]
 		}
 	],
 	"item": [
 		{
 			"name": "Whaler's Fix",
-			"source": "BOE",
+			"source": "boe",
 			"page": 0,
 			"type": "P",
 			"rarity": "common",
 			"value": 2500,
 			"entries": [
-				"Give yourself the mind of a whaler with Whaler's Fix! Upon consumption, lose 20 {@variantrule Toll Points|BOE}."
+				"Give yourself the mind of a whaler with Whaler's Fix! Upon consumption, lose 20 {@variantrule Toll Points|boe}."
 			]
 		},
 		{
 			"name": "Like Clockwork",
-			"source": "BOE",
+			"source": "boe",
 			"page": 0,
 			"type": "P",
 			"rarity": "uncommon",
 			"value": 10000,
 			"entries": [
-				"Keep your internals well-oiled... just Like Clockwork! Upon consumption, become {@condition inebriated|BOE} for 8 hours and gain +15ft of walking speed until you are no longer {@condition inebriated|BOE}."
+				"Keep your internals well-oiled... just Like Clockwork! Upon consumption, become {@condition inebriated|boe} for 8 hours and gain +15ft of walking speed until you are no longer {@condition inebriated|boe}."
 			]
 		},
 		{
 			"name": "Death 21",
-			"source": "BOE",
+			"source": "boe",
 			"page": 0,
 			"type": "P",
 			"rarity": "uncommon",
 			"value": 10000,
 			"entries": [
 				"Always keep your best hand for when it matters most. Death 21—best the man in blackjack!",
-				"Upon consumption, become {@condition inebriated|BOE} for eight hours and become inable to starve or sleep until you are no longer {@condition inebriated|BOE}."
+				"Upon consumption, become {@condition inebriated|boe} for eight hours and become inable to starve or sleep until you are no longer {@condition inebriated|boe}."
 			]
 		},
 		{
 			"name": "Red Sap",
-			"source": "BOE",
+			"source": "boe",
 			"page": 0,
 			"type": "P",
 			"rarity": "uncommon",
 			"value": 22500,
 			"entries": [
-				"Red Sap—sweet, fiery wrath in a bottle! Upon consumption, become {@condition inebriated|BOE} for 8 hours and enter {@classFeature rage|Barbarian|PHB|1} for 10 minutes."
+				"Red Sap—sweet, fiery wrath in a bottle! Upon consumption, become {@condition inebriated|boe} for 8 hours and enter {@classFeature rage|Barbarian|PHB|1} for 10 minutes."
 			]
 		},
 		{
 			"name": "High Shelf",
-			"source": "BOE",
+			"source": "boe",
 			"page": 0,
 			"type": "P",
 			"rarity": "uncommon",
 			"value": 30000,
 			"entries": [
-				"Live life with aristocratic flair, always pick stuff off the High Shelf! Upon consumption, become {@condition inebriated|BOE} for 8 hours and gain advantage on a single roll of your choice while {@condition inebriated|BOE}."
+				"Live life with aristocratic flair, always pick stuff off the High Shelf! Upon consumption, become {@condition inebriated|boe} for 8 hours and gain advantage on a single roll of your choice while {@condition inebriated|boe}."
 			]
 		}
 	],
+	"race": [
+		{
+			"name": "Duhaní",
+			"source": "boe",
+			"page": "0",
+				"creatureTypes": [
+					"abberation"
+	     ],
+			"ability": [
+				{
+					"wis": 2
+				},
+				{
+					"int": 2
+				}
+			],
+				"skillProficiencies": [
+         {
+				"nature": true,
+        "choose": {
+            "from": [
+                "arcana",
+                "athletics",
+                "insight",
+                "intimidation"
+            ],
+            "count": 1
+          }
+        }
+      ],
+			"languageProficiencies": [
+				{
+					"daedic": true,
+					"abyssal": true
+				}
+			],
+			"size": ["M, L"],
+			"speed": "35",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "",
+					"entries": [
+						"The Duhaní stem from an ancient folktale which was told to younglings by village clerics to scare them into respecting the motherly gift of life as is, being creatures born from greedy men and women going to a witch and demanding their head be cut off, wolf teeth be stuck into their neck and their body to be resurrected. Such procedures create headless, bloodthirsty creatures which can never die and can never have their hunger be satisfied... at least until people created very sugary treats."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Age",
+					"entries": [
+						"Sapient, sane Duhaní tend to be centuries-old due to their eldritch nature making time pass by slower when it comes to aging. Most have the physique of able-bodied adults."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Personality",
+					"entries": [
+						"Duhaní have seen many things and are definitely not the same as they were all those years ago, most having nihilistic or absurdist outlooks on life. A constant in all sane Duhaní is immense wisdom and understanding of nature."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Bizarre Familiarity",
+					"entries": [
+						"Being born from an eldritch ritual, you can feel a connection to those of your kind. When you are within 100ft of an eldritch creature (i.e. Mimics, Illithids)—whether they are disguised, hidden, or otherwise—you feel their presence as an uncanny sensation of nostalgic familiarity."
+					]
+				},
+		    {
+			"type": "entries",
+			"name": "By Any Means",
+			"entries": [
+				"Whenever you are near a fresh corpse you have killed, you may choose to consume it whole, which will take a specific amount of time and feed you for an amount of time dependant on the size of the corpse. Regardless, when you do consume a corpse, all creatures who witness the corpse's consumption will gain 1d10 Toll.",
+				{
+					"type": "table",
+					"caption": "",
+					"colLabels": [
+						"Size",
+						"Time Eating",
+						"Days Satiated"
+					],
+					"colStyles": [
+						"col-2",
+						"col-5",
+						"col-5"
+					],
+					"rows": [
+						[
+							"Tiny", "5 minutes", "3 days"
+						],
+						[
+							"Small", "10 minutes", "5 days"
+						],
+						[
+							"Medium", "15 minutes", "7 days"
+						]
+					]
+				}
+			]
+		 }
+		]
+	 }
+	],
 	"deity": [
 		{
+			"name": "Łolon",
+			"source": "boe",
+			"title": "Queen of Souls",
+			"pantheon": "Daedic",
+			"category": "Motherly Trinity",
+			"symbol": "one circle with an 'x' on top"
+		},
+		{
+			"name": "Y'svårulí",
+			"source": "boe",
+			"title": "Queen of Nature",
+			"pantheon": "Daedic",
+			"category": "Motherly Trinity",
+			"symbol": "two circles stacked vertically, with one line going through both"
+		},
+		{
+			"name": "Atìradi",
+			"source": "boe",
+			"title": "Queen of Spirits",
+			"pantheon": "Daedic",
+			"category": "Motherly Trinity",
+			"symbol": "three circles stacked vertically"
+		},
+		{
 			"name": "Ròilos",
-			"source": "BOE",
-			"page": 0,
-			"title": "Lord Time",
-			"domains": [
-				"Fate",
-				"Time"
-			],
-			"pantheon": "Fifteen Children",
-			"symbol": "a circle with a line extending up from its radius, with another line extending to the right but stopping at the circle barrier",
-			"alignment": [
-				"L",
-				"N"
-			]
+			"source": "boe",
+			"title": "The Timekeeper",
+			"pantheon": "Daedic",
+			"category": "Children of Łolon",
+			"symbol": "a circle with two lines originating at its center, one going up and another going right"
+		},
+		{
+			"name": "Cìarapi",
+			"source": "boe",
+			"title": "The Bardic Soul",
+			"pantheon": "Daedic",
+			"category": "Children of Łolon",
+			"symbol": "a circle with two lines, one originating at the center and going up and another crossing through diagonally"
+		},
+		{
+			"name": "Mlauìa",
+			"source": "boe",
+			"title": "The Still Life",
+			"pantheon": "Daedic",
+			"category": "Children of Łolon",
+			"symbol": "a circle with an inverted triangle in the middle"
+		},
+		{
+			"name": "Nàtòli",
+			"source": "boe",
+			"title": "Fear Incarnate",
+			"pantheon": "Daedic",
+			"category": "Children of Łolon",
+			"symbol": "a circle with an 'x' on top"
+		},
+		{
+			"name": "Jauìpo",
+			"source": "boe",
+			"title": "The Unknown Face",
+			"pantheon": "Daedic",
+			"category": "Children of Łolon",
+			"symbol": "a circle with three vertical lines going through the middle"
+		},
+		{
+			"name": "Lacros",
+			"source": "boe",
+			"title": "The Grovetender",
+			"pantheon": "Daedic",
+			"category": "Children of Y'svårulí",
+			"symbol": "two circles stacked vertically with a triangle pointing up intersecting both"
+		},
+		{
+			"name": "Híâcla",
+			"source": "boe",
+			"title": "The Wave Maker",
+			"pantheon": "Daedic",
+			"category": "Children of Y'svårulí",
+			"symbol": "two circles stacked vertically with a horizontal line going through the bottom circle and a vertical line going through the top one"
+		},
+		{
+			"name": "Caratir",
+			"source": "boe",
+			"title": "The Ice King",
+			"pantheon": "Daedic",
+			"category": "Children of Y'svårulí",
+			"symbol": "two circles stacked vertically with two diagonal lines stem from the centers of both circles, going opposite ways"
+		},
+		{
+			"name": "Łhra",
+			"source": "boe",
+			"title": "Lady Of Steel",
+			"pantheon": "Daedic",
+			"category": "Children of Y'svårulí",
+			"symbol": "two circles stacked vertically with two vertical lines going through both circles and a horizontal line going through the bottom circle"
+		},
+		{
+			"name": "Plauìad",
+			"source": "boe",
+			"title": "The Earth Mover",
+			"pantheon": "Daedic",
+			"category": "Children of Y'svårulí",
+			"symbol": "two circles stacked vertically with a square intersecting both circle's centers"
 		},
 		{
 			"name": "Eìtalíî",
-			"source": "BOE",
-			"title": "King Nothing",
-			"domains": [
-				"Death",
-				"War"
-			],
-			"pantheon": "Fifteen Children",
-			"symbol": "three circles stacked vertically, two touching one another by the lines and one touching both circle's radius, with a line going through them all, the middle circle having an additional two lines going outward perpendicularly in an upward diagonal fashion",
-			"alignment": [
-				"L",
-				"E"
-			]
+			"source": "boe",
+			"title": "The Judge",
+			"pantheon": "Daedic",
+			"category": "Children of Atìradi",
+			"symbol": "three circles stacked vertically with three lines; one line goes through the middle of all circles, while the other two extend from the center of the middle circle in an upward diagonal fashion"
+		},
+		{
+			"name": "Clamias",
+			"source": "boe",
+			"title": "",
+			"pantheon": "Daedic",
+			"category": "Children of Atìradi",
+			"symbol": "three circles stacked vertically with two triangles intersecting all three circle's centers, pointing upward"
+		},
+		{
+			"name": "Patar",
+			"source": "boe",
+			"title": "The Caretaker",
+			"pantheon": "Daedic",
+			"category": "Children of Atìradi",
+			"symbol": "three circles stacked vertically with connecting diagonal lines going through each circle's center"
+		},
+	  {
+			"name": "Cìabalouìl",
+			"source": "boe",
+			"title": "The Aberrant Pestilence",
+			"pantheon": "Daedic",
+			"category": "Children of Atìradi",
+			"symbol": "three circles stacked vertically with two vertical lines going through all circles with an 'x' inside the middle circle"
+		},
+		{
+			"name": "Rhvìs",
+			"source": "boe",
+			"title": "The Executioner",
+			"pantheon": "Daedic",
+			"category": "Children of Atìradi",
+			"symbol": "three circles stacked vertically with three horizontal lines going through each circle's centers"
 		}
 	]
 }
