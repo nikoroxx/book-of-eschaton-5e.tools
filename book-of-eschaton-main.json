@@ -720,7 +720,7 @@
 			"source": "boe",
 			"page": "0",
 				"creatureTypes": [
-					"aberration": true
+					"abberation"
 	     ],
 			"ability": [
 				{
@@ -730,20 +730,20 @@
 					"int": 2
 				}
 			],
-			 "skillProficiencies": [
-                {
+				"skillProficiencies": [
+         {
 				"nature": true,
-                "choose": {
-                    "from": [
-                        "arcana",
-                        "athletics",
-                        "insight",
-                        "intimidation"
-                    ],
-                "count": 1
-                    }
-                }
+        "choose": {
+            "from": [
+                "arcana",
+                "athletics",
+                "insight",
+                "intimidation"
             ],
+            "count": 1
+          }
+        }
+      ],
 			"languageProficiencies": [
 				{
 					"daedic": true,
@@ -813,7 +813,7 @@
 				}
 			]
 		 }
-	   ]
+		]
 	 }
 	],
 	"deity": [
@@ -935,7 +935,7 @@
 			"title": "The Inevitable",
 			"pantheon": "Daedic",
 			"category": "Children of Atìradi",
-			"symbol": "three circles stacked vertically with two triangles intersecting all three of the circle's centers, pointing upward"
+			"symbol": "three circles stacked vertically with two triangles intersecting all three circle's centers, pointing upward"
 		},
 		{
 			"name": "Patar",
