@@ -720,7 +720,7 @@
 			"source": "boe",
 			"page": "0",
 				"creatureTypes": [
-					"abberation"
+					"aberration": true
 	     ],
 			"ability": [
 				{
@@ -730,20 +730,20 @@
 					"int": 2
 				}
 			],
-				"skillProficiencies": [
-         {
+			 "skillProficiencies": [
+                {
 				"nature": true,
-        "choose": {
-            "from": [
-                "arcana",
-                "athletics",
-                "insight",
-                "intimidation"
+                "choose": {
+                    "from": [
+                        "arcana",
+                        "athletics",
+                        "insight",
+                        "intimidation"
+                    ],
+                "count": 1
+                    }
+                }
             ],
-            "count": 1
-          }
-        }
-      ],
 			"languageProficiencies": [
 				{
 					"daedic": true,
@@ -813,7 +813,7 @@
 				}
 			]
 		 }
-		]
+	   ]
 	 }
 	],
 	"deity": [
@@ -932,10 +932,10 @@
 		{
 			"name": "Clamias",
 			"source": "boe",
-			"title": "",
+			"title": "The Inevitable",
 			"pantheon": "Daedic",
 			"category": "Children of Atìradi",
-			"symbol": "three circles stacked vertically with two triangles intersecting all three circle's centers, pointing upward"
+			"symbol": "three circles stacked vertically with two triangles intersecting all three of the circle's centers, pointing upward"
 		},
 		{
 			"name": "Patar",
@@ -948,7 +948,7 @@
 	  {
 			"name": "Cìabalouìl",
 			"source": "boe",
-			"title": "The Aberrant Pestilence",
+			"title": "The Aberrant",
 			"pantheon": "Daedic",
 			"category": "Children of Atìradi",
 			"symbol": "three circles stacked vertically with two vertical lines going through all circles with an 'x' inside the middle circle"
